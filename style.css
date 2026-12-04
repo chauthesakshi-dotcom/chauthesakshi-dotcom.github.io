@@ -1,0 +1,229 @@
+/* Reset & Global */
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: rgb(0, 33, 18);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px; /* Increased base font size */
+    line-height: 1.6;
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Navbar */
+  nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(98, 31, 0);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  nav ul {
+    display: flex;
+    justify-content: center;
+  }
+  
+  nav ul li {
+    list-style: none;
+    margin: 0 23px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.05rem;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    color: rgb(121, 121, 233);
+    font-size: 1.1rem;
+  }
+  
+  .left {
+    font-size: 1.7rem;
+    font-weight: 700;
+  }
+  
+  /* Sections */
+  section {
+    padding: 80px 10%;
+    font-size: 1.05rem;
+  }
+  
+  /* Home Section */
+  .first {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 60px;
+  }
+  
+  .first > div {
+    width: 40%;
+  }
+  
+  .leftSection {
+    font-size: 2.4rem;
+  }
+  
+  .rightSection img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  /* Text Highlights */
+  .purple {
+    color: rgb(76, 241, 169);
+  }
+  
+  #element {
+    color: rgb(241, 233, 76);
+    font-weight: bold;
+  }
+  
+  /* Headings */
+  h2 {
+    margin-bottom: 25px;
+    font-size: 2.2rem;
+    color: rgb(76, 241, 233);
+  }
+  
+  /* Cards Layout */
+  .services,
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+  
+  .card {
+    background: rgb(0, 58, 60);
+    padding: 22px;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    transition:
+      transform 0.3s,
+      box-shadow 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Forms (future-ready) */
+  form input,
+  form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+  }
+  
+  form button {
+    padding: 12px 18px;
+    background: rgb(76, 241, 112);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: rgb(121, 50, 190);
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 22px;
+    background: rgb(98, 0, 0);
+    margin-top: 40px;
+    font-size: 1rem;
+  }
+  
+  /* Tablets & small laptops */
+  @media (max-width: 1024px) {
+    section {
+      padding: 60px 8%;
+    }
+  
+    .leftSection {
+      font-size: 2rem;
+    }
+  }
+  
+  /* Mobile phones */
+  @media (max-width: 768px) {
+    nav {
+      flex-direction: column;
+      height: auto;
+      padding: 10px 0;
+    }
+  
+    nav ul {
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 0;
+    }
+  
+    nav ul li {
+      margin: 10px 0;
+    }
+  
+    .first {
+      flex-direction: column;
+      text-align: center;
+      gap: 30px;
+    }
+  
+    .first > div {
+      width: 100%;
+    }
+  
+    .leftSection {
+      font-size: 1.7rem;
+    }
+  
+    section {
+      padding: 50px 6%;
+    }
+  }
+  
+  /* Very small phones */
+  @media (max-width: 480px) {
+    .left {
+      font-size: 1.3rem;
+    }
+  
+    h2 {
+      font-size: 1.7rem;
+    }
+  
+    .card {
+      padding: 18px;
+      font-size: 1rem;
+    }
+  
+    footer {
+      font-size: 0.9rem;
+    }
+  }
