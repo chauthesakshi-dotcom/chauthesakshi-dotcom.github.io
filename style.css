@@ -227,3 +227,26 @@
       font-size: 0.9rem;
     }
   }
+
+  .btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  background: rgb(161, 76, 241);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: rgb(130, 50, 210);
+  transform: translateY(-2px);
+}
